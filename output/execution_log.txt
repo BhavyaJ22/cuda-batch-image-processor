@@ -1,0 +1,16 @@
+GPU Device: Tesla T4 (SMs: 40)
+Processing 200 images from 'data/input' -> 'output' (filter: both)
+[ 25/200] img_024.pgm (512x512) | Kernel time: 0.044 ms
+[ 50/200] img_049.pgm (512x512) | Kernel time: 0.044 ms
+[ 75/200] img_074.pgm (512x512) | Kernel time: 0.042 ms
+[100/200] img_099.pgm (512x512) | Kernel time: 0.048 ms
+[125/200] img_124.pgm (512x512) | Kernel time: 0.049 ms
+[150/200] img_149.pgm (512x512) | Kernel time: 0.048 ms
+[175/200] img_174.pgm (512x512) | Kernel time: 0.048 ms
+[200/200] img_199.pgm (512x512) | Kernel time: 0.049 ms
+
+=== Batch Summary ===
+Total Images Processed: 200
+Total Pixels Processed: 52428800
+Total GPU Kernel Time:  9.242 ms
+GPU Throughput:         5672.66 MPixels/sec
